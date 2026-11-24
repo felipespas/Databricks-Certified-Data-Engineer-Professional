@@ -31,6 +31,9 @@ schema = "customer_id STRING, email STRING, first_name STRING, last_name STRING,
         .table("delete_requests")
 )
 
+# wait to the query finishes
+
+
 # COMMAND ----------
 
 # MAGIC %sql
@@ -92,7 +95,7 @@ def process_deletes(microBatchDF, batchId):
 # COMMAND ----------
 
 # MAGIC %sql
-# MAGIC SELECT * FROM customers_orders@v6
+# MAGIC SELECT * FROM customers_orders@v4
 # MAGIC EXCEPT
 # MAGIC SELECT * FROM customers_orders
 

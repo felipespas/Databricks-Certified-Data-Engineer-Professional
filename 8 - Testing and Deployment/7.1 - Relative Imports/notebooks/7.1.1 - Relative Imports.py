@@ -1,4 +1,11 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# dependencies = [
+#   "../wheels/shapes-1.0.0-py3-none-any.whl",
+# ]
+# ///
 # MAGIC %run ./helpers/cube_notebook
 
 # COMMAND ----------
